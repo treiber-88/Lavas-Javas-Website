@@ -1,0 +1,2 @@
+I want you to create a website for a local coffee shop, but you shouldn't do it from scratch. Look at this website https://lavas-coffee.square.site/ and basically just make an exact replica of it. Do not generate an art, there is *an individual who shall remain nameless* who is adverse to AI art.
+Any questions you have please compile into a list and ask them before gettings started.
